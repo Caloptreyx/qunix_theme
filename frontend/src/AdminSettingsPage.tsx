@@ -653,7 +653,7 @@ import { useLocation, useNavigate } from 'react-router';
 import { z } from 'zod';
 import getAllEggs from '@/api/admin/nests/getAllEggs.ts';
 import { axiosInstance, httpErrorToHuman } from '@/api/axios.ts';
-import Button from '@/elements/Button.tsx';
+import Button from '@/elements/buttons/Button.tsx';
 import { useToast } from '@/providers/ToastProvider.tsx';
 import { qunixThemeSettingsSchema } from './lib/schemas.ts';
 import { cssUrl, isSafeUrl } from './lib/validation.ts';
